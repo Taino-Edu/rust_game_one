@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo build *)",
+      "Bash(gh auth *)",
+      "Bash(git config *)"
+    ]
+  }
+}
